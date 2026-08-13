@@ -124,6 +124,6 @@ You built a real operator, watched it self-heal, and understand *why* it behaves
 the way it does. You also found — by breaking it — the one thing it can't yet do:
 enforce contents. That's the doorway to Part II.
 
-**When you're ready, ask for Part II** (Sessions 6–10: idempotent updates, status,
-events, error/requeue handling, finalizers) and I'll write it against the exact
-code you now have.
+**Next:** [Session 6 — Idempotency & updates](./session-06-idempotency-and-updates.md),
+the start of Part II (idempotent updates, status, events, error/requeue handling,
+finalizers). Clear the 7 questions above first — Part II assumes them.

@@ -46,27 +46,28 @@ Rules this course sticks to:
 > the 7 checkpoints listed at the end of Session 5.
 
 ### Part II — Making it correct  *(intermediate)*
-6. **Idempotency & updates** — `CreateOrUpdate`; make the operator fix drift (revert manual edits, apply message changes)
-7. **Status & conditions** — report observed state back into `.status`; the status subresource
-8. **Events & proper logging** — emit Kubernetes events; structured logging with `logr`
-9. **Requeue, retries & errors** — what `Reconcile`'s return values mean; error-handling patterns; backoff
-10. **Finalizers** — run cleanup logic before a resource is deleted
+6. [Idempotency & updates](./session-06-idempotency-and-updates.md) — `CreateOrUpdate`; make the operator fix drift (revert manual edits, apply message changes)
+7. [Status & conditions](./session-07-status-and-conditions.md) — report observed state back into `.status`; the status subresource
+8. [Events & proper logging](./session-08-events-and-logging.md) — emit Kubernetes events; structured logging with `logr`
+9. [Requeue, retries & errors](./session-09-requeue-and-errors.md) — what `Reconcile`'s return values mean; error-handling patterns; backoff
+10. [Finalizers](./session-10-finalizers.md) — run cleanup logic before a resource is deleted
 
 ### Part III — Running for real  *(advanced)*
-11. **RBAC & deploying in-cluster** — RBAC markers, ServiceAccount; build an image with OrbStack; `make deploy`
-12. **Admission webhooks** — validating & defaulting your Custom Resource
-13. **Testing operators** — `envtest`; unit-testing `Reconcile`
-14. **Observability & operations** — metrics, health/readiness probes, leader election
+11. [RBAC & deploying in-cluster](./session-11-rbac-and-deploy.md) — RBAC markers, ServiceAccount; build an image with OrbStack; `make deploy`
+12. [Admission webhooks](./session-12-webhooks.md) — validating & defaulting your Custom Resource
+13. [Testing operators](./session-13-testing.md) — `envtest`; unit-testing `Reconcile`
+14. [Observability & operations](./session-14-observability.md) — metrics, health/readiness probes, leader election
 
 ### Part IV — Advanced API & capstone
-15. **API evolution** — multiple versions, conversion webhooks, printer columns, validation markers
-16. **Managing real workloads** — extend `PlatformService` to own a `Deployment` + `Service`
-17. **Packaging & distribution** — Kustomize overlays, bundling, multi-arch images, intro to OLM
-18. **Capstone** — design & ship your own small operator end-to-end
+15. [API evolution](./session-15-api-evolution.md) — multiple versions, conversion webhooks, printer columns, validation markers
+16. [Managing real workloads](./session-16-real-workloads.md) — extend `PlatformService` to own a `Deployment` + `Service`
+17. [Packaging & distribution](./session-17-packaging.md) — Kustomize overlays, bundling, multi-arch images, intro to OLM
+18. [Capstone](./session-18-capstone.md) — design & ship your own small operator end-to-end
 
-> Parts II–IV are written on request, a part at a time, so each builds on the
-> code you actually finished. When you clear the Session 5 gate, say the word and
-> I'll write Part II.
+> All 18 sessions are written and build on one another. Do them in order — the
+> code in each session assumes the code from the one before. If anything doesn't
+> compile or behave as described, that's a great thing to bring back and debug
+> together.
 
 ---
 
